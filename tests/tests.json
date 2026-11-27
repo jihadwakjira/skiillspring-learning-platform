@@ -1,0 +1,73 @@
+[
+  {
+    "name": "Complete a lesson and retain progress",
+    "sanity": true,
+    "viewport": "desktop",
+    "covers": [
+      "course navigation",
+      "lesson completion",
+      "database progress persistence",
+      "overview progress summary"
+    ],
+    "description": "Verifies a learner can open a course lesson, mark it complete, and see the saved progress after reloading.",
+    "steps": [
+      "Open My courses",
+      "Open HTML & CSS Foundations",
+      "Mark the first lesson as complete",
+      "Return to Overview",
+      "Reload the page"
+    ],
+    "expected": "The lesson remains marked complete and the overview completion count and percentage include it."
+  },
+  {
+    "name": "Submit a complete quiz and view the result",
+    "viewport": "desktop",
+    "covers": [
+      "quiz answer selection",
+      "quiz validation",
+      "score calculation",
+      "quiz result persistence"
+    ],
+    "description": "Verifies all quiz questions can be answered, scored, and saved to the learner progress history.",
+    "steps": [
+      "Open Quizzes",
+      "Choose an answer for each of the four questions",
+      "Submit answers",
+      "Reload the page and open Quizzes"
+    ],
+    "expected": "A score out of four is displayed and the saved attempt appears in the quiz history."
+  },
+  {
+    "name": "Prevent quiz submission with unanswered questions",
+    "viewport": "mobile",
+    "covers": [
+      "quiz required-answer validation",
+      "mobile navigation and quiz interaction"
+    ],
+    "description": "Verifies an incomplete quiz cannot be submitted and provides clear feedback on a narrow screen.",
+    "steps": [
+      "Open Quizzes on a mobile viewport",
+      "Select an answer for only one question",
+      "Tap Submit answers"
+    ],
+    "expected": "A message asks the learner to answer all four questions and no quiz attempt is added."
+  },
+  {
+    "name": "Filter courses and open external learning resources",
+    "viewport": "desktop",
+    "covers": [
+      "course category filtering",
+      "learning resource directory",
+      "external resource navigation"
+    ],
+    "description": "Verifies course category filters show matching learning paths and resource links are available.",
+    "steps": [
+      "Open My courses",
+      "Select the Programming filter",
+      "Verify Java Programming and JavaScript Essentials are listed",
+      "Open Resources",
+      "Open the MDN Web Docs resource"
+    ],
+    "expected": "Only programming courses are shown under the filter and the MDN resource opens in a separate browser tab."
+  }
+]
